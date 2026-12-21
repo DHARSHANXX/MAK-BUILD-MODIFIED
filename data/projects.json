@@ -1,6 +1,216 @@
 {
   "projects": [
     {
+      "id": "bite-club-omr",
+      "slug": "bite-club-omr",
+      "sourceFolder": "bite-club-omr",
+      "titleEn": "Bite Club Cafe Interior, OMR",
+      "titleTa": "பைட் கிளப் கஃபே இன்டீரியர், ஓஎம்ஆர்",
+      "titleTaClean": "பைட் கிளப் கஃபே இன்டீரியர், ஓஎம்ஆர்",
+      "titleTaStatus": "verified",
+      "category": "interior",
+      "location": "OMR, Chennai",
+      "locationTa": "ஓஎம்ஆர், சென்னை",
+      "status": "Completed",
+      "statusTa": "நிறைவுற்றது",
+      "photoCount": 4,
+      "cover": "images/projects/bite-club-omr/cover-1080.jpg",
+      "coverBase": "images/projects/bite-club-omr/cover",
+      "coverFilename": "bite-club-omr-1.jpg",
+      "coverOriginal": "images/originals/bite-club-omr/bite-club-omr-1.jpg",
+      "coverAlt": "Bite Club cafe interior, OMR - view 1",
+      "coverWidths": [
+        768,
+        1080,
+        1600
+      ],
+      "coverWidth": 1600,
+      "coverHeight": 1200,
+      "images": [
+        {
+          "id": "bite-club-omr-01",
+          "index": 1,
+          "filename": "bite-club-omr-1.jpg",
+          "original": "images/originals/bite-club-omr/bite-club-omr-1.jpg",
+          "base": "images/projects/bite-club-omr/01-bite-club-omr-view-1",
+          "src": "images/projects/bite-club-omr/01-bite-club-omr-view-1-1080.jpg",
+          "thumb": "images/projects/bite-club-omr/01-bite-club-omr-view-1-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bite Club cafe interior, OMR - view 1"
+        },
+        {
+          "id": "bite-club-omr-02",
+          "index": 2,
+          "filename": "bite-club-omr-2.jpg",
+          "original": "images/originals/bite-club-omr/bite-club-omr-2.jpg",
+          "base": "images/projects/bite-club-omr/02-bite-club-omr-view-2",
+          "src": "images/projects/bite-club-omr/02-bite-club-omr-view-2-1080.jpg",
+          "thumb": "images/projects/bite-club-omr/02-bite-club-omr-view-2-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bite Club cafe interior, OMR - view 2"
+        },
+        {
+          "id": "bite-club-omr-03",
+          "index": 3,
+          "filename": "bite-club-omr-3.jpg",
+          "original": "images/originals/bite-club-omr/bite-club-omr-3.jpg",
+          "base": "images/projects/bite-club-omr/03-bite-club-omr-view-3",
+          "src": "images/projects/bite-club-omr/03-bite-club-omr-view-3-1080.jpg",
+          "thumb": "images/projects/bite-club-omr/03-bite-club-omr-view-3-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bite Club cafe interior, OMR - view 3"
+        },
+        {
+          "id": "bite-club-omr-04",
+          "index": 4,
+          "filename": "bite-club-omr-4.jpg",
+          "original": "images/originals/bite-club-omr/bite-club-omr-4.jpg",
+          "base": "images/projects/bite-club-omr/04-bite-club-omr-view-4",
+          "src": "images/projects/bite-club-omr/04-bite-club-omr-view-4-1080.jpg",
+          "thumb": "images/projects/bite-club-omr/04-bite-club-omr-view-4-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bite Club cafe interior, OMR - view 4"
+        }
+      ]
+    },
+    {
+      "id": "bharani-residence",
+      "slug": "bharani-residence",
+      "sourceFolder": "bharani-residence",
+      "titleEn": "Bharani Residence, Sirkazhi",
+      "titleTa": "பரணி இல்லம், சீர்காழி",
+      "titleTaClean": "பரணி இல்லம், சீர்காழி",
+      "titleTaStatus": "verified",
+      "category": "residential",
+      "location": "Sirkazhi",
+      "locationTa": "சீர்காழி",
+      "status": "Completed",
+      "statusTa": "நிறைவுற்றது",
+      "photoCount": 4,
+      "cover": "images/projects/bharani-residence/cover-1080.jpg",
+      "coverBase": "images/projects/bharani-residence/cover",
+      "coverFilename": "bharani-day.jpg",
+      "coverOriginal": "images/originals/bharani-residence/bharani-day.jpg",
+      "coverAlt": "Bharani Residence, Sirkazhi - day view",
+      "coverWidths": [
+        768,
+        1080,
+        1600
+      ],
+      "coverWidth": 1600,
+      "coverHeight": 1200,
+      "images": [
+        {
+          "id": "bharani-residence-01",
+          "index": 1,
+          "filename": "bharani-day.jpg",
+          "original": "images/originals/bharani-residence/bharani-day.jpg",
+          "base": "images/projects/bharani-residence/01-bharani-day",
+          "src": "images/projects/bharani-residence/01-bharani-day-1080.jpg",
+          "thumb": "images/projects/bharani-residence/01-bharani-day-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bharani Residence, Sirkazhi - day view"
+        },
+        {
+          "id": "bharani-residence-02",
+          "index": 2,
+          "filename": "bharani-night.jpg",
+          "original": "images/originals/bharani-residence/bharani-night.jpg",
+          "base": "images/projects/bharani-residence/02-bharani-night",
+          "src": "images/projects/bharani-residence/02-bharani-night-1080.jpg",
+          "thumb": "images/projects/bharani-residence/02-bharani-night-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bharani Residence, Sirkazhi - night view"
+        },
+        {
+          "id": "bharani-residence-03",
+          "index": 3,
+          "filename": "bharani-day-balcony.jpg",
+          "original": "images/originals/bharani-residence/bharani-day-balcony.jpg",
+          "base": "images/projects/bharani-residence/03-bharani-day-balcony",
+          "src": "images/projects/bharani-residence/03-bharani-day-balcony-1080.jpg",
+          "thumb": "images/projects/bharani-residence/03-bharani-day-balcony-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bharani Residence, Sirkazhi - day view (balcony elevation)"
+        },
+        {
+          "id": "bharani-residence-04",
+          "index": 4,
+          "filename": "bharani-night-balcony.jpg",
+          "original": "images/originals/bharani-residence/bharani-night-balcony.jpg",
+          "base": "images/projects/bharani-residence/04-bharani-night-balcony",
+          "src": "images/projects/bharani-residence/04-bharani-night-balcony-1080.jpg",
+          "thumb": "images/projects/bharani-residence/04-bharani-night-balcony-480.webp",
+          "widths": [
+            480,
+            768,
+            1080,
+            1600,
+            2000
+          ],
+          "width": 1024,
+          "height": 576,
+          "alt": "Bharani Residence, Sirkazhi - night view (balcony elevation)"
+        }
+      ]
+    },
+    {
       "id": "senthil-residence-sirkazhi",
       "slug": "senthil-residence-sirkazhi",
       "sourceFolder": "Senthil-residence- sirkazhi",

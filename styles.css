@@ -6490,6 +6490,8 @@ body.service-modal-lock {
 .album-covers-grid .album-card:nth-child(4) { transition-delay: 240ms; }
 .album-covers-grid .album-card:nth-child(5) { transition-delay: 320ms; }
 .album-covers-grid .album-card:nth-child(6) { transition-delay: 400ms; }
+.album-covers-grid .album-card:nth-child(7) { transition-delay: 480ms; }
+.album-covers-grid .album-card:nth-child(8) { transition-delay: 560ms; }
 
 /* 18. Card Hover States (Packages & Contact Cards) */
 .package-card,
@@ -6893,20 +6895,37 @@ html[lang="ta"] .nav-link {
   letter-spacing: 0;
 }
 
-@media (min-width: 900px) and (max-width: 1400px) {
+/* Tamil mode switches to hamburger menu below 1200px to keep logo, actions & quote button uncrowded */
+@media (max-width: 1199px) {
   html[lang="ta"] .nav-menu {
-    gap: clamp(8px, 1.1vw, 18px);
+    display: none;
   }
-  html[lang="ta"] .nav-link {
-    font-size: clamp(0.73rem, 0.90vw, 0.84rem);
+  html[lang="ta"] .mobile-nav-toggle {
+    display: flex;
   }
-  html[lang="ta"] .header-actions .btn-primary {
-    font-size: clamp(0.73rem, 0.90vw, 0.84rem);
-    padding: 8px 13px;
+}
+
+@media (min-width: 1024px) {
+  html[lang="ta"] .header-actions .btn-primary,
+  html[lang="ta"] .header-actions .header-quote-btn {
+    font-size: clamp(0.72rem, 0.85vw, 0.80rem);
+    padding: 9px 14px;
     white-space: nowrap;
   }
+}
+
+@media (min-width: 1200px) {
+  html[lang="ta"] .brand-lockup {
+    flex-shrink: 0;
+  }
+  html[lang="ta"] .nav-menu {
+    gap: clamp(8px, 1.1vw, 16px);
+  }
+  html[lang="ta"] .nav-link {
+    font-size: clamp(0.72rem, 0.85vw, 0.80rem);
+  }
   html[lang="ta"] .brand-tag {
-    letter-spacing: clamp(0.06em, 0.12vw, 0.18em);
+    letter-spacing: clamp(0.06em, 0.12vw, 0.16em);
   }
 }
 

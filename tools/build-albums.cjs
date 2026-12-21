@@ -17,6 +17,54 @@ const WIDTHS = [480, 768, 1080, 1600, 2000];
 
 const PROJECTS_META = [
   {
+    id: 'bite-club-omr',
+    slug: 'bite-club-omr',
+    sourceFolder: 'bite-club-omr',
+    titleEn: 'Bite Club Cafe Interior, OMR',
+    titleTa: 'பைட் கிளப் கஃபே இன்டீரியர், ஓஎம்ஆர்',
+    titleTaReview: 'verified',
+    category: 'interior',
+    location: 'OMR, Chennai',
+    locationTa: 'ஓஎம்ஆர், சென்னை',
+    status: 'Completed',
+    statusTa: 'நிறைவுற்றது',
+    coverFile: 'bite-club-omr-1.jpg',
+    altMap: {
+      'bite-club-omr-1.jpg':
+        'Bite Club cafe interior, OMR - view 1',
+      'bite-club-omr-2.jpg':
+        'Bite Club cafe interior, OMR - view 2',
+      'bite-club-omr-3.jpg':
+        'Bite Club cafe interior, OMR - view 3',
+      'bite-club-omr-4.jpg':
+        'Bite Club cafe interior, OMR - view 4'
+    }
+  },
+  {
+    id: 'bharani-residence',
+    slug: 'bharani-residence',
+    sourceFolder: 'bharani-residence',
+    titleEn: 'Bharani Residence, Sirkazhi',
+    titleTa: 'பரணி இல்லம், சீர்காழி',
+    titleTaReview: 'verified',
+    category: 'residential',
+    location: 'Sirkazhi',
+    locationTa: 'சீர்காழி',
+    status: 'Completed',
+    statusTa: 'நிறைவுற்றது',
+    coverFile: 'bharani-day.jpg',
+    altMap: {
+      'bharani-day.jpg':
+        'Bharani Residence, Sirkazhi - day view',
+      'bharani-night.jpg':
+        'Bharani Residence, Sirkazhi - night view',
+      'bharani-day-balcony.jpg':
+        'Bharani Residence, Sirkazhi - day view (balcony elevation)',
+      'bharani-night-balcony.jpg':
+        'Bharani Residence, Sirkazhi - night view (balcony elevation)'
+    }
+  },
+  {
     id: 'senthil-residence-sirkazhi',
     slug: 'senthil-residence-sirkazhi',
     sourceFolder: 'Senthil-residence- sirkazhi',
@@ -186,6 +234,14 @@ const PROJECTS_META = [
 ];
 
 function cleanSlug(filename, idx) {
+  if (filename === 'bite-club-omr-1.jpg') return '01-bite-club-omr-view-1';
+  if (filename === 'bite-club-omr-2.jpg') return '02-bite-club-omr-view-2';
+  if (filename === 'bite-club-omr-3.jpg') return '03-bite-club-omr-view-3';
+  if (filename === 'bite-club-omr-4.jpg') return '04-bite-club-omr-view-4';
+  if (filename === 'bharani-day.jpg') return '01-bharani-day';
+  if (filename === 'bharani-night.jpg') return '02-bharani-night';
+  if (filename === 'bharani-day-balcony.jpg') return '03-bharani-day-balcony';
+  if (filename === 'bharani-night-balcony.jpg') return '04-bharani-night-balcony';
   if (filename.includes('blue-meeting-room')) return '01-blue-meeting-room';
   if (filename.includes('orange-meeting-room')) return '02-orange-meeting-room';
   if (filename.includes('collab-room')) return '03-collab-room';
